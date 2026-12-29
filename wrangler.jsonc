@@ -1,0 +1,13 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "vaultflare",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01",
+  "durable_objects": { "bindings": [{ "name": "VAULTS", "class_name": "VaultObject" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["VaultObject"] }],
+  "r2_buckets": [{ "binding": "BLOBS", "bucket_name": "vaultflare" }],
+  // Days to keep replaced and deleted file versions. Offline devices need them to merge edits.
+  "vars": { "HISTORY_DAYS": "30" },
+  "observability": { "enabled": true }
+  // Set the access token with: npx wrangler secret put AUTH_TOKEN (at least 32 characters)
+}

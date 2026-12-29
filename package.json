@@ -1,0 +1,37 @@
+{
+  "name": "vaultflare-worker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "test": "vitest run test/worker.test.ts",
+    "test:plugin": "vitest run test/plugin.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "cloudflare": {
+    "bindings": {
+      "AUTH_TOKEN": {
+        "description": "Access token for your devices, at least 32 characters. Generate one with `openssl rand -hex 32` and save it: the plugin asks for it."
+      },
+      "BLOBS": {
+        "description": "Stores the contents of your files."
+      },
+      "VAULTS": {
+        "description": "Keeps each vault's index and notifies devices about changes."
+      },
+      "HISTORY_DAYS": {
+        "description": "Days to keep replaced and deleted file versions."
+      }
+    }
+  },
+  "devDependencies": {
+    "@cloudflare/vitest-plugin": "^1.13.2",
+    "@cloudflare/workers-types": "^5.20261225.1",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.177.0"
+  }
+}
