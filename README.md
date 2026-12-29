@@ -18,6 +18,26 @@ npx wrangler deploy
 npx wrangler secret put AUTH_TOKEN
 ```
 
+## Updating
+
+Updates are not installed automatically. An older Worker keeps working until the plugin needs a newer one, and the plugin then tells you to update the server. Updating keeps your files, vaults and access token.
+
+**If you used the deploy button**, Cloudflare made a copy of this repository in your Git account. In a clone of that copy, run:
+
+```sh
+git remote add upstream https://github.com/Renato-Silva/vaultflare-worker.git    # first time only
+git fetch upstream
+git checkout upstream/main -- src test package.json package-lock.json
+git commit -m "Update Vaultflare Worker"
+git push
+```
+
+Cloudflare deploys the new version after the push. This leaves your `wrangler.jsonc` unchanged, because it holds the names of your Worker and bucket. If an update needs a change there, the release notes will say so.
+
+**If you connected a fork to Cloudflare**, choose Sync fork on its GitHub page.
+
+**If you deployed from the command line**, run `git pull`, `npm install` and `npm run deploy`.
+
 ## Security
 
 `AUTH_TOKEN` gives full access to every vault on the Worker. If a vault does not use end-to-end encryption, anyone with access to the Cloudflare account can read its files.
