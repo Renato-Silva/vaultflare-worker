@@ -4,7 +4,7 @@ The server for [Vaultflare](https://github.com/Renato-Silva/vaultflare-plugin), 
 
 ![A line typed in Obsidian on the desktop appears in the mobile layout a few seconds later, and a box ticked there updates the desktop](https://raw.githubusercontent.com/Renato-Silva/vaultflare-plugin/main/docs/demo.gif)
 
-*Two Obsidian windows on one computer, one in the mobile layout.*
+*Two Obsidian windows on one computer, one in the mobile layout. The sync wait was shortened for this recording; changes normally take about 4–6 seconds to appear.*
 
 After deploying, [install the plugin](https://community.obsidian.md/plugins/vaultflare) on each device. To see how it differs from Obsidian Sync, Self-hosted LiveSync and Remotely Save, read the [comparison](https://github.com/Renato-Silva/vaultflare-plugin#compared-with-the-alternatives).
 
