@@ -2,6 +2,12 @@
 
 The server for [Vaultflare](https://github.com/Renato-Silva/vaultflare-plugin), an Obsidian plugin that keeps vaults in sync across devices. It runs in your own Cloudflare account. File contents are stored in R2, and a Durable Object per vault orders changes and notifies devices.
 
+![A line typed in Obsidian on the desktop appears in the mobile layout a few seconds later, and a box ticked there updates the desktop](https://raw.githubusercontent.com/Renato-Silva/vaultflare-plugin/main/docs/demo.gif)
+
+*Two Obsidian windows on one computer, one in the mobile layout.*
+
+After deploying, [install the plugin](https://community.obsidian.md/plugins/vaultflare) on each device. To see how it differs from Obsidian Sync, Self-hosted LiveSync and Remotely Save, read the [comparison](https://github.com/Renato-Silva/vaultflare-plugin#compared-with-the-alternatives).
+
 ## Deploy
 
 [![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/Renato-Silva/vaultflare-worker)
